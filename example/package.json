@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@react-native/metro-babel-transformer": "^0.81.0",
-    "react": "19.1.0",
+    "react": "19.3.1",
     "react-native": "^0.81.5"
   },
   "devDependencies": {
