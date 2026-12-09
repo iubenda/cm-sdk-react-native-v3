@@ -16,14 +16,14 @@
     "react-native": "^0.81.5"
   },
   "devDependencies": {
-    "@babel/core": "^7.25.7",
-    "@react-native-community/cli": "^15.1.0",
-    "@react-native-community/cli-platform-ios": "^15.1.0",
-    "@react-native/babel-preset": "^0.81.5",
-    "@react-native/metro-config": "^0.81.5",
-    "babel-plugin-module-resolver": "^4.1.0",
-    "react-native-builder-bob": "^0.30.2",
-    "react-native-test-app": "^4.4.5"
+    "@babel/core": "^8.1.5",
+    "@react-native-community/cli": "^21.1.1",
+    "@react-native-community/cli-platform-ios": "^21.1.1",
+    "@react-native/babel-preset": "^0.88.1",
+    "@react-native/metro-config": "^0.88.1",
+    "babel-plugin-module-resolver": "^5.0.3",
+    "react-native-builder-bob": "^0.44.1",
+    "react-native-test-app": "^5.4.17"
   },
   "engines": {
     "node": ">=18"
