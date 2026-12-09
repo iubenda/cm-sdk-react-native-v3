@@ -23,7 +23,7 @@
     "@react-native/metro-config": "^0.81.5",
     "babel-plugin-module-resolver": "^4.1.0",
     "react-native-builder-bob": "^0.30.2",
-    "react-native-test-app": "^4.4.5"
+    "react-native-test-app": "^5.4.17"
   },
   "engines": {
     "node": ">=18"
