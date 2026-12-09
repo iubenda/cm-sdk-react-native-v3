@@ -21,7 +21,7 @@
     "@react-native-community/cli-platform-ios": "^15.1.0",
     "@react-native/babel-preset": "^0.81.5",
     "@react-native/metro-config": "^0.81.5",
-    "babel-plugin-module-resolver": "^4.1.0",
+    "babel-plugin-module-resolver": "^5.0.3",
     "react-native-builder-bob": "^0.30.2",
     "react-native-test-app": "^4.4.5"
   },
